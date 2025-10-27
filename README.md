@@ -104,8 +104,8 @@ Inicia el menú interactivo para gestionar la base de datos y realizar escaneos 
 | **[2]** | #️⃣ Agregar hash manual | Añade un hash específico (ej. phash) manualmente |
 | **[3]** | 🔍 Escanear sitio web | Escanea una URL y exporta automáticamente |
 | **[4]** | 📋 Escanear múltiples sitios | Escanea un archivo de URLs y exporta automáticamente |
-| **[5]** | 🖼️  Verificar imagen específica |
-| **[6]** | 📊 Ver estadísticas |
+| **[5]** | 🖼️  Verificar imagen específica | Compara una URL de imagen individual con todos los hashes en la DB |
+| **[6]** | 📊 Ver estadísticas | Muestra el recuento de objetivos y el historial de detecciones |
 | **[7]** | 📜 Listar hashes objetivo | Muestra todos los target_ids para gestión |
 | **[8]** | 🗑️ Borrar hash por ID | Elimina un hash específico (requiere ID) |
 | **[9]** | 💣 Limpiar/Resetear Base de Datos | Elimina TODOS los hashes (requiere confirmación) |
